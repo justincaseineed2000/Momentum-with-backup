@@ -1,0 +1,2 @@
+import * as React from "react"; import { cn } from "@/lib/utils";
+export function Slider({className,value=[0],min=0,max=100,step=1,onValueChange,...props}:{className?:string;value?:number[];min?:number;max?:number;step?:number;onValueChange?:(v:number[])=>void}) { return <input type="range" min={min} max={max} step={step} value={value[0]??min} onChange={e=>onValueChange?.([Number(e.target.value)])} className={cn("h-2 w-full cursor-pointer accent-primary",className)} {...props}/>; }
